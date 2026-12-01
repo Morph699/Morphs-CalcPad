@@ -1,3 +1,5 @@
+<img width="1664" height="2496" alt="image" src="https://github.com/user-attachments/assets/910cb036-fd31-4ec2-8f8e-20bac84de8c5" />
+
 Morphs CalcPad v1.05
 
 The High-Precision Scientific Calculator with a Zero-Knowledge Encrypted Stealth
