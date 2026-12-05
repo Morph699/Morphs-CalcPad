@@ -1,4 +1,4 @@
-<img width="1664" height="2496" alt="image" src="https://github.com/user-attachments/assets/910cb036-fd31-4ec2-8f8e-20bac84de8c5" />
+<img width="896" height="437" alt="image" src="https://github.com/user-attachments/assets/3acca3e0-beaf-4e1b-8036-c7ea265767cf" />
 
 Morphs CalcPad v1.05
 
